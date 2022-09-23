@@ -1,3 +1,3 @@
 Page Menu
 
-[Test Page](Test Page)
+[Test Page](Test-Page)
