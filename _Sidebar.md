@@ -4,7 +4,7 @@
 ### Tutorials
 [Test Page 1](Test-Page-1)
 
-### Analysis
+### Analyse
 
 ### Entwurf
 [Mögliche Lösungsansätze](Mögliche-Lösungsansätze) \
