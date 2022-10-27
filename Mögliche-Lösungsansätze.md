@@ -9,9 +9,9 @@ Android Media Player API \
 ## eher WebRTC
 ![Interaction Diagram WebRTC](https://github.com/xrchisense/xrevent-broadcaster-unity/blob/main/Documentation/Images/WebRTC02.png?raw=true)
 GStreamer Bind
-Unity WebRTC (https://docs.unity3d.com/Packages/com.unity.webrtc@2.4/manual/requirements.html) <br\>
+Unity WebRTC (https://docs.unity3d.com/Packages/com.unity.webrtc@2.4/manual/requirements.html) <br/>
 Jitsi Meet (https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-mobile-jitsi-meet, https://github.com/avstack/jitsi-meet-unity-demo, https://github.com/avstack/gst-meet, https://github.com/mrayy/mrayGStreamerUnity, https://community.jitsi.org/t/gst-meet-connecting-native-code-including-unity-to-jitsi-meet-status-update/117094, https://github.com/linh-nh/gstreamer-jitsi-meet,  https://www.youtube.com/watch?v=AlmOvYJzIoI)
 
 ## eher Beides
 Unity WebView <br\>
-GeckoView browser engine ([1](https://github.com/IanPhilips/UnityOculusAndroidVRBrowser), 2, 3, ...) <br\>
+GeckoView browser engine ([1](https://github.com/IanPhilips/UnityOculusAndroidVRBrowser), 2, 3, ...) <br/>
