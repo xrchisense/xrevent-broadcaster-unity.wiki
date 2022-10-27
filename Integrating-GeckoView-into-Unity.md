@@ -1,4 +1,4 @@
-[GeckoView ](https://wiki.mozilla.org/Mobile/GeckoView)is a broser engine API for Android. Essentially Gekkoview is [Gecko](https://wiki.mozilla.org/Gecko:Overview) packaged as reuseable Android library. It is used to power Firefox on Android devices starting from version xxx. It serves a similar purpose to the Android build-in WebView, but is in contrast to that including advanced Web functionalities.
+[GeckoView ](https://wiki.mozilla.org/Mobile/GeckoView)is a broser engine API for Android. Essentially Gekkoview is [Gecko](https://wiki.mozilla.org/Gecko:Overview) packaged as reuseable Android library. It is used to power Firefox on Android devices starting from version xxx. Due to its decoupled nature from the GUI it is also used in other browsers especially built for VR such as [Firefox Reality](https://blog.mozilla.org/blog/2018/09/18/firefox-reality-now-available/). It serves a similar purpose to the Android build-in WebView, but is in contrast to that including advanced Web functionalities.
 
 ![Diagram of the technology stack for the GeckoDemo](https://github.com/xrchisense/xrevent-broadcaster-unity/blob/main/Documentation/Images/GeckoTechStack.png)
 
