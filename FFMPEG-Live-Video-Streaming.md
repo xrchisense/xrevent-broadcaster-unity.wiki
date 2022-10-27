@@ -2,7 +2,7 @@ Complete ffmpeg documentation: http://ffmpeg.org/ffmpeg-all.html#rtmp
 
 ## General Live Streaming Terminology
 
-https://github.com/xrchisense/xrevent-broadcaster-unity/blob/main/Documentation/Images/Screenshot_2022-09-27_at_17-45-31_ffserver___FFmpeg.png
+![](https://github.com/xrchisense/xrevent-broadcaster-unity/blob/main/Documentation/Images/Screenshot_2022-09-27_at_17-45-31_ffserver___FFmpeg.png)
 
 Image Source: https://trac.ffmpeg.org/wiki/ffserver
 
