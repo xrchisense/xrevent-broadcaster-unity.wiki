@@ -3,7 +3,7 @@
 Android Media Player API <br/>
 [FFmpeg Bind](http://giganeo.com/2017/10/29/ffmpeg-unity-bind/)
 
-**Kein Lösungsansatz für Quest, Quest2:** <br/>
+**Kein Lösungsansatz für Quest, Quest2** <br/>
 [VRChat Ansatz:](https://docs.vrchat.com/docs/video-players) Nutzt AVPro mit Link Resolver für [whitelisted](https://docs.vrchat.com/docs/www-whitelist) Services wie z.B. Youtube, Twitch, etc. **Frage**: Warum geht der Link Resolver nicht für Quest????? Es gibt wohl Workarounds ([1](https://ask.vrchat.com/t/protv-by-architechanon-usage-guides-and-walkthroughs/7029/11), [2](https://streamlink.github.io/)), die fragwürdig sind.
 
 ## eher WebRTC
