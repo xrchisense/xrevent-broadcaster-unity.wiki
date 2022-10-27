@@ -3,9 +3,15 @@
 Android Media Player API \
 [FFmpeg Bind](http://giganeo.com/2017/10/29/ffmpeg-unity-bind/)
 
+**Kein Lösungsansatz für Quest, Quest2:** \
+[VRChat Ansatz:](https://docs.vrchat.com/docs/video-players) Nutzt AVPro mit Link Resolver für [whitelisted](https://docs.vrchat.com/docs/www-whitelist) Services wie z.B. Youtube, Twitch, etc. **Frage**: Warum geht der Link Resolver nicht für Quest????? Es gibt wohl Workarounds ([1](https://ask.vrchat.com/t/protv-by-architechanon-usage-guides-and-walkthroughs/7029/11), [2](https://streamlink.github.io/)), die fragwürdig sind.
+
 ## eher WebRTC
 ![Interaction Diagram WebRTC](https://github.com/xrchisense/xrevent-broadcaster-unity/blob/main/Documentation/Images/WebRTC02.png?raw=true)
-
-
+GStreamer Bind
+Unity WebRTC (https://docs.unity3d.com/Packages/com.unity.webrtc@2.4/manual/requirements.html) \
+Jitsi Meet (https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-mobile-jitsi-meet, https://github.com/avstack/jitsi-meet-unity-demo, https://github.com/avstack/gst-meet, https://github.com/mrayy/mrayGStreamerUnity, https://community.jitsi.org/t/gst-meet-connecting-native-code-including-unity-to-jitsi-meet-status-update/117094, https://github.com/linh-nh/gstreamer-jitsi-meet,  https://www.youtube.com/watch?v=AlmOvYJzIoI)
 
 ## eher Beides
+Unity WebView \
+GeckoView browser engine ([1](https://github.com/IanPhilips/UnityOculusAndroidVRBrowser), 2, 3, ...) \
