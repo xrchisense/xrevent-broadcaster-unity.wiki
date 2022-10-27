@@ -7,7 +7,7 @@
 ### Analyse
 
 ### Entwurf
-[Mögliche Lösungsansätze](Mögliche-Lösungsansätze) \
+[Mögliche Lösungsansätze](Mögliche-Lösungsansätze) 
 
 
 
