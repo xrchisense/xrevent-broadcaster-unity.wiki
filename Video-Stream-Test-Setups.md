@@ -1,0 +1,101 @@
+| Test Setup                                   | Short Description | Status |
+|----------------------------------------------|-------------------|--------|
+| [Local WebRTC Setup with Unreal Media Server](Video%20Stream%20Test%20Setups#local-webrtc-setup-with-unreal-media-server) | This local media server is easy to setup for a one-to-many broadcasting architecture and good for learning about various protocols as the server has a simple GUI and is free or charge. It is useful for learning about WebRTC signaling the practical way. | complete |
+|  |  |  |
+| [Toms RTMP/HLS Server](Video%20Stream%20Test%20Setups#toms-rtmphls-server) |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+## Local WebRTC Setup with Unity WebRTC and Unity RenderStreaming
+
+#### Prerequisites
+- Unity
+- VS Code
+
+#### Preparations
+1. [Install Unity WebRTC](https://docs.unity3d.com/Packages/com.unity.webrtc@2.4/manual/install.html) preview package.
+2. [Install Unity Render Streaming Package](https://docs.unity3d.com/Packages/com.unity.renderstreaming@3.1/manual/installation.html)
+
+#### Node signaling server
+
+#### Android build
+
+#### Quest 2 build
+
+#### Browser-to-Unity streaming
+
+#### Making changes to a Unity Package
+1. For development you might want to change a packages code. In Unity this is not possible for packages imported from the Unity registry. 
+2. The easiest way to modify code anyway is to import the package as usually and move the created package folder from 'Libraries/../..' over to a different destination of your hard disk.
+3. Then import the package from this local destination from your harddrive.
+4. Now you can modify the scripts.
+
+
+
+## Local WebRTC Setup with Unreal Media Server
+
+The Unreal Media Server allows you to test WebRTC locally without the need for a webserver installation, any headache about NAT or https problems. It may be used for client WebRTC development on a local machine first and than expand to remote later.
+
+#### Preparations
+
+1. [Download ](http://www.umediaserver.net/umediaserver/download.html)Unreal Media Server.
+2. [Download ](http://www.umediaserver.net/umediaserver/source.html)the SDK as it contains the 'WebRTC_Publisher' for capturing video and the 'WebRTC_Player' for playing it in a browser.
+
+#### Setting up the Server
+
+ 3. 'Open Unreal Media Server Configuration' application.
+ 4. Create a 'New live broadcast ...' by clicking right mouse button on 'Live broadcasts'.
+ 5. Select 'Rebroadcast live RTMP / RTSP / WebRTC ...' and click OK.
+ 6. Insert a 'Live broadcast Alias' and remember it, as it ist the alias used to connect to this server thread.
+ 7. Select 'webrtc' protocol and provide a password.
+ 8. (Optional) Deselect 'Multicast delivery'.
+ 9. Click 'OK' and the 'live broadcast' server will start.
+10. (Hint!) The server might start on an network adapter you might not want. To be sure to slect the right network adapter select 'File > Properties' and select the appropriate 'Network Interface'. Also note the used ports. They neend no change.
+
+#### Connecting the WebRTC Publisher
+
+11. Copy '\\Unreal Streaming Technologies SDK v14.0\\WebRTC_Publisher' from the 'UMediaSDK.zip' to a directory of your choice.
+12. Open the 'WebRTC_Publisher/publish.html' webpage.
+13. Enter 'Alias', 'Password' and 'IP Address'.
+14. Select 'TCP' and H.264 codec.
+15. Click 'Apply' and 'Publish'. This should show 'Publishing in progress ...' below the buttons. Also the 'Live Encoder Connections' are shown in the Server window in the correspondent tab.
+
+#### Show video with WebRTC Player
+
+17. Copy '\\Unreal Streaming Technologies SDK v14.0\\WebRTC_Player' from the 'UMediaSDK.zip' to a directory of your choice.
+18. Open the 'WebRTC_Player/play.html' with an editor and change 'Alias', 'IP Address' and 'Protocol' in the function 'UnrealWebRTCPlayer()' to your settings.
+19. Save the file and open it with your Browser.
+20. The Live Broadcast should show.
+
+#### Windows 7 Firewall
+
+1. You may need to modify Firewall settings on your Windows machine so that the WebRTC Player can connect the Unreal Media Server. This might only apply for Win7.
+2. Open 'Windows Firewall mit erweiterter Sicherheit'.
+3. Right click on 'Eingehende Regel' and select 'Neue Regel ...'
+4. Select 'Port' and 'weiter'.
+5. Enter the ports and protocols you are using for the server. Usually 5119 (Signaling Server) and 5135 (Port for the streaming media). You can look up the ports you are using in File > Properties ... in the Unreal Mediaserver Application.
+6. Do the same fo the 'Ausgehende Regeln'.
+7. The connection should work now.
+
+#### Debugging in Firefox
+
+21. Use the 'Network Analyzer' (Shortcut STRG + SHIFT + i) to check the SDP negotiation process.
+22. Use 'about:webrtc' to see the WebRTC debug protocol.
+
+#### Display WebRTC_Player with Oculus 2 Browser
+
+23. Copy '\\Unreal Streaming Technologies SDK v14.0\\WebRTC_Player' from the 'UMediaSDK.zip' to the download folder of your Oculus 2 by using the USB or other means.
+24. To acces the 'play.html' file and display the player open the browser and enter [file:///sdcard/](file:///sdcard/) . This will give you a file list in the browser.
+25. Navigate to the 'play.html' and play.
+26. The video should play now.
+27. (Hint!) Don't forget to edit the 'play.html' with your appropriate settings. See step 18. above.
+
+## Toms RTMP/HLS Server
+
+**Input:** \
+[rtmp://173.212.192.241:1935/show/](rtmp://173.212.192.241:1935/show/)_streamkey_\
+oder in OBS: [rtmp://173.212.192.241:1935/show](rtmp://173.212.192.241:1935/show) und streamkey in extra Feld.
+
+**Output:**\
+https://vmd22715.contaboserver.net:8080/live/\\\_streamkey\\\_/index.m3u8
