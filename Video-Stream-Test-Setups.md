@@ -1,6 +1,8 @@
 | Test Setup                                   | Short Description | Status |
 |----------------------------------------------|-------------------|--------|
 | [Local WebRTC Setup with Unreal Media Server](Video%20Stream%20Test%20Setups#local-webrtc-setup-with-unreal-media-server) | This local media server is easy to setup for a one-to-many broadcasting architecture and good for learning about various protocols as the server has a simple GUI and is free or charge. It is useful for learning about WebRTC signaling the practical way. | complete |
+| [Local WebRTC Setup with Unity WebRTC and Unity RenderStreaming](Video%20Stream%20Test%20Setups#Local-WebRTC-Setup-with-Unity-WebRTC-and-Unity-RenderStreaming)|  |  |
+| [Local/Remote WebRTC Setup with OBS Studio WebRTC](Video%20Stream%20Test%20Setups#Local/Remote-WebRTC-Setup-with-OBS-Studio-WebRTC) |  |  |
 |  |  |  |
 | [Toms RTMP/HLS Server](Video%20Stream%20Test%20Setups#toms-rtmphls-server) |  |  |
 |  |  |  |
@@ -30,6 +32,13 @@
 2. The easiest way to modify code anyway is to import the package as usually and move the created package folder from 'Libraries/../..' over to a different destination of your hard disk.
 3. Then import the package from this local destination from your harddrive.
 4. Now you can modify the scripts.
+
+## Local/Remote WebRTC Setup with OBS Studio WebRTC
+There is a WebRTC enabled Verision of OBS Studio available.
+
+#### Preparations
+1. Download [OBS Studio WebRTC](https://github.com/CoSMoSoftware/OBS-studio-webrtc/releases) 
+
 
 
 
