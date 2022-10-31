@@ -11,6 +11,7 @@
 
 [Existing Unity Packages](Existing-Unity-Packages)<br/>
 [Protocol Overview](Protocol-Overview)<br/>
+[HLS Player Overview](HLS-Player-Overview)<br/>
 
 [SFU Overview](SFU-Overview)<br/>
 [MCU Overview](MCU-Overview)<br/>
