@@ -1,6 +1,6 @@
 ## P2P HLS Media Loader
 
-| Name | Video Protocol| Video Codec | Audio Codec | Look&Feel | License|  |  |
+| Name | Network Protocol|  |  | Look&Feel | License|  |  |
 |------|--|--|--|--|--|--|--|
 | [Clappr]()| HLS | | | +++ |  |  |  |
 | [HLS.js]()| HLS  | | | |  |  |  |
