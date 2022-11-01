@@ -16,13 +16,18 @@ https://github.com/webtorrent/bittorrent-tracker
 
 ## P2P Protocols/Networks
 
-| Protocol | |  |  | Size | Speed | Relecancy for Use Case  |  |
+| Protocol | Discription |  |  | Size | Speed | Relecancy for Use Case  |  |
 |------|--|--|--|--|--|--|--|
 | [BitTorrent]()|  | | | |  |  |  |
-| [DirectConnect]()|  | | | |  |  |  |
+| [WebTorrent]()| BitTorrent Protocol on top of WebRTC | | | |  |  |  |
 | [Matrix]()|  | | | |  |  |  |
+| [DirectConnect]()|  | | | |  |  |  |
+| []()|  | | | |  |  |  |
 | [eDonkey]()|  | | | |  |  |  |
 | [Freenet]()|  | | | |  |  |  |
 | [Gnutella]()|  | | | |  |  |  |
 | [libp2p]()|  | | | |  |  |  |
+| []()|  | | | |  |  |  |
+| []()|  | | | |  |  |  |
+| []()|  | | | |  |  |  |
 | []()|  | | | |  |  |  |
