@@ -6,7 +6,7 @@ BigBlueButton
 
 [Jitsi Documentation](https://jitsi.github.io/handbook/docs/architecture)
 
-![jitsi components diagram]https://github.com/xrchisense/xrevent-broadcaster-unity/blob/main/Documentation/Images/jitsi_components_diagram.png
+![jitsi_components_diagram]https://github.com/xrchisense/xrevent-broadcaster-unity/blob/main/Documentation/Images/jitsi_components_diagram.png
 
 ## BigBlueButton
 [BBB Documentation](https://docs.bigbluebutton.org/2.5/install.html)
