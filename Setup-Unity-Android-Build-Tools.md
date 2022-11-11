@@ -1,3 +1,6 @@
+## Abstract
+This tutorial documents how to setup your Unity in a way to be able to code your java plugin directly in the Unity IDE. Unity can compile your .java classes directly from the Assets folder. Just drop your .java files in a subfolder e.g. Assets/Java and Unity will find them and hand them over to [Gradle](https://gradle.org/) the Build Tool used to create the Android Unity Player (Anrdoid App) for Android phones, Quest, Quest 2.
+
 ## Prerequisites
 
 * Unity 2020.3.22f1
