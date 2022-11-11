@@ -11,5 +11,6 @@
 * Remove all Graphics APIs except 'OpenGLES3'. Check 'Require ES3.1' and 'Require ES3.1+AEP'. This will add the Android Extension Pack (AEP).
 * Set 'Minimum API Level' to 25
 * Set Scripting Backend to IL2CPP.
-4.
+4. Add 'Android Logcat' Package from the Unity Package Reristry using the Package Manager from Unity.
+5.
 
