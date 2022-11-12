@@ -4,8 +4,10 @@ The WebRTC architecture within your browser has tree main parts: Audio Enging, V
 ![Diagram of WebRTC Architecture in your Browser](https://github.com/xrchisense/xrevent-broadcaster-unity/blob/main/Documentation/Images/webrtc-public-diagram-for-website.png) \
 Source: [WebRTC.org Architecture](https://webrtc.github.io/webrtc-org/architecture/)
 
-## WebRTC Architecture on the Web
->>Diagram here<<
+## WebRTC Transport Architecture on the Web
+>> MORE DIAGRAM About the TURN STUN, ETC HERE <<
+
+![Interaction Diagram WebRTC](https://github.com/xrchisense/xrevent-broadcaster-unity/blob/main/Documentation/Images/WebRTC02.png?raw=true)
 
 [Coturn](https://github.com/coturn/coturn): Free open source implementation of TURN and STUN Server for VoIP media
 
