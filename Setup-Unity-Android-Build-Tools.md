@@ -15,5 +15,5 @@ This tutorial documents how to setup your Unity in a way to be able to code your
 * Set 'Minimum API Level' to 25
 * Set Scripting Backend to IL2CPP.
 4. Add 'Android Logcat' Package from the Unity Package Reristry using the Package Manager from Unity.
-5.
+5. Our Broadcaster Plugin is using the GeckoView Library Project. To make the binaries (.class) files in the Android archive (.aar) [available](https://docs.unity3d.com/560/Documentation/Manual/AndroidAARPlugins.html), put them under 'Assets/Plugins/Android'.
 
