@@ -10,7 +10,7 @@ Android Media Player API <br/>
 [VRChat Ansatz:](https://docs.vrchat.com/docs/video-players) Nutzt AVPro mit Link Resolver für [whitelisted](https://docs.vrchat.com/docs/www-whitelist) Services wie z.B. Youtube, Twitch, etc. **Frage**: Warum geht der Link Resolver nicht für Quest????? Es gibt wohl Workarounds ([1](https://ask.vrchat.com/t/protv-by-architechanon-usage-guides-and-walkthroughs/7029/11), [2](https://streamlink.github.io/)), die fragwürdig sind.
 
 ## eher WebRTC
-![Interaction Diagram WebRTC](https://github.com/xrchisense/xrevent-broadcaster-unity/blob/main/Documentation/Images/WebRTC02.png?raw=true)
+GStreamer can be used for creating WebRTC streams to an e.g. SFU.
 
 GStreamer Bind <br/>
 Unity WebRTC (https://docs.unity3d.com/Packages/com.unity.webrtc@2.4/manual/requirements.html) <br/>
