@@ -20,3 +20,14 @@ Jitsi Meet (https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-mobile-jit
 Unity WebView <br/>
 GeckoView browser engine ([1](https://github.com/IanPhilips/UnityOculusAndroidVRBrowser), 2, 3, ...) The Geckoview browser uses internally googles [exoplayer2](https://github.com/google/ExoPlayer/tree/r2.15.0) api.<br/>
 [Servo browser engine](https://github.com/servo/servo)
+
+
+
+
+
+# Using GeckoView for data ingest
+
+## Getting the image from GeckoView to Unity
+
+android.view.Surface > FBO > OES
+
