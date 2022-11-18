@@ -30,5 +30,5 @@ GeckoView browser engine ([1](https://github.com/IanPhilips/UnityOculusAndroidVR
 ## Getting the image from GeckoView to Unity
 android.view.Surface > FBO > OES
 
-https://github.com/xrchisense/xrevent-broadcaster-unity/blob/main/Documentation/Images/GeckoRenderingOverview.png
+![Image of the Texture Pipeline](https://github.com/xrchisense/xrevent-broadcaster-unity/blob/main/Documentation/Images/GeckoRenderingOverview.png)
 
