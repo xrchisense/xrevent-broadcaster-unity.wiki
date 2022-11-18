@@ -6,19 +6,11 @@
 | [ION-SFU](https://github.com/pion/ion-sfu) |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |
-| [Galène](https://galene.org/) | Universities |  |  | disconnects during calls, etc.  |  |  |  |
+| [Galène](https://galene.org/) | Universities | Verv easy to [deploy](https://galene.org/INSTALL.html) Video Chat application  |  | disconnects during calls, in the test instance no possibilities to change anything, written in GO  |  |  |  |
 
 ## Jitsi:
 
 ## Galene:
-
-Very easy first "setup":
-
-https://galene.org/INSTALL.html
-
-In this test instance no possibility to change anything.
-
-Hurdle: written in GO.....
 
 TODO: find the html/js that gets served and may be possible to adapt.
 
