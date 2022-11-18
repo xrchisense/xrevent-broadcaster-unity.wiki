@@ -20,12 +20,6 @@
 
 [Here](https://artemis.mt.haw-hamburg.de/xrchitecture/xrevent/xrevent-broadcaster/-/tree/mediasoup) is the Repo with the WIP-Files
 
-Very Very Very low level API!. **NPM Import of the package only possible on Linux/Mac!**
-
-Plus: everything seems possible
-
-Hurdle: Very time-consuming to build most from scratch, had to install Linux.
-
 TODO: Finish the setup of simple Streamer/Server/Client.
 
 ## ION.
