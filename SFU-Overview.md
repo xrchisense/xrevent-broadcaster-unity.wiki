@@ -1,4 +1,4 @@
-| Name | used by | Description | License | Issues | Evaluated |  |  |
+| Name | used by | Description | License | Issues | Opportunities | Evaluated  |  |
 |------|---------|-------------|---------|--------|--|--|--|
 |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |
@@ -6,7 +6,7 @@
 |  |  |  |  |  |  |  |  |
 | [Janus](https://janus.conf.meetecho.com/) | formally used by Mozilla |  |  |  |  |  |  |
 | [ION-SFU](https://github.com/pion/ion-sfu) |  |  |  |  |  |  |  |
-| MediaSoup  | BigBlueButton, [Mozilla Hubs](https://hubs.mozilla.com/docs/system-overview.html)|  |  |  Quite Low-Level Framework |  |  |  |
+| MediaSoup  | BigBlueButton, [Mozilla Hubs](https://hubs.mozilla.com/docs/system-overview.html)|  |  |  Very Low-Level API, **NPM Import of the package only possible on Linux/Mac!**, rather for projects starting from scratch  | everything seems possible  |  |  |
 |  |  |  |  |  |  |  |  |
 | [Galène](https://galene.org/) | Universities | Very easy to [deploy](https://galene.org/INSTALL.html) Video Chat application  |  | disconnects during calls, in the test instance no possibilities to change anything, written in GO  |  |  |  |
 
