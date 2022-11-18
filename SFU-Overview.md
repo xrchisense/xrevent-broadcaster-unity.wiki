@@ -1,12 +1,14 @@
-| Name | used by | Description | License | Issues |  |  |  |
+| Name | used by | Description | License | Issues | Evaluated |  |  |
 |------|---------|-------------|---------|--------|--|--|--|
-| [Janus](https://janus.conf.meetecho.com/) | formally used by Mozilla |  |  |  |  |  |  |
-| MediaSoup  | BigBlueButton, [Mozilla Hubs](https://hubs.mozilla.com/docs/system-overview.html)|  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
 | [Jitsi Video Bridge](https://jitsi.org/jitsi-videobridge/) | Jitsi, CCC |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+| [Janus](https://janus.conf.meetecho.com/) | formally used by Mozilla |  |  |  |  |  |  |
 | [ION-SFU](https://github.com/pion/ion-sfu) |  |  |  |  |  |  |  |
+| MediaSoup  | BigBlueButton, [Mozilla Hubs](https://hubs.mozilla.com/docs/system-overview.html)|  |  |  Quite Low-Level Framework |  |  |  |
 |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
-| [Galène](https://galene.org/) | Universities | Verv easy to [deploy](https://galene.org/INSTALL.html) Video Chat application  |  | disconnects during calls, in the test instance no possibilities to change anything, written in GO  |  |  |  |
+| [Galène](https://galene.org/) | Universities | Very easy to [deploy](https://galene.org/INSTALL.html) Video Chat application  |  | disconnects during calls, in the test instance no possibilities to change anything, written in GO  |  |  |  |
 
 ## Jitsi:
 
@@ -15,12 +17,6 @@
 TODO: find the html/js that gets served and may be possible to adapt.
 
 ## Janus:
-
-## ION.
-
-Plus: Seems like a good middle ground beteween MediaSoup and Galene, but written in GO.
-
-TODO: gather more information
 
 ## Mediasuop:
 
@@ -33,3 +29,11 @@ Plus: everything seems possible
 Hurdle: Very time-consuming to build most from scratch, had to install Linux.
 
 TODO: Finish the setup of simple Streamer/Server/Client.
+
+## ION.
+
+Plus: Seems like a good middle ground beteween MediaSoup and Galene, but written in GO.
+
+TODO: gather more information
+
+
