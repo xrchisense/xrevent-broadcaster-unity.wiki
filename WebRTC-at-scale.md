@@ -18,7 +18,7 @@ Source: [WebRTC.org Architecture](https://webrtc.github.io/webrtc-org/architectu
 
 **Origin Group:** Nodes in origin group distribute the streams to the nodes in the edge group. Viewers should not get connected to the nodes in the origin group to play the streams only to broadcast streams. 
 
-**Edge Group:** Nodes (Media Server) in the edge group get streams from nodes in the origin group to send them to the viewers. Nodes in this group should not ingest stream and these nodes does not perform any actions like transcoding or transmuxing. 
+**Edge Group:** Nodes (Media Server) in the edge group get streams from nodes in the origin group to send them to the viewers. Nodes in this group should not ingest stream and these nodes do not perform any actions like transcoding or transmuxing. 
 
 **MongoDB:** ...
 
