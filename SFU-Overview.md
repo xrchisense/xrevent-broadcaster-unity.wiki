@@ -12,9 +12,7 @@
 
 ## Jitsi:
 
-## Galene:
 
-TODO: find the html/js that gets served and may be possible to adapt.
 
 ## Janus:
 
@@ -36,4 +34,6 @@ Plus: Seems like a good middle ground beteween MediaSoup and Galene, but written
 
 TODO: gather more information
 
+## Galene:
 
+TODO: find the html/js that gets served and may be possible to adapt.
