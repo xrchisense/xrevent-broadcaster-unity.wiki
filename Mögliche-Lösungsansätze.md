@@ -28,6 +28,7 @@ GeckoView browser engine ([1](https://github.com/IanPhilips/UnityOculusAndroidVR
 # Using GeckoView for data ingest
 
 ## Getting the image from GeckoView to Unity
-
 android.view.Surface > FBO > OES
+
+https://github.com/xrchisense/xrevent-broadcaster-unity/blob/main/Documentation/Images/GeckoRenderingOverview.png
 
