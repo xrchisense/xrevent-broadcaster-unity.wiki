@@ -12,9 +12,9 @@
 
 ## Jitsi:
 
-Jitsi can be[ customized in two ways:](https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-web1https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-web1)
+Jitsi can be customized in two ways:
 
-#### [1. Customizing jitsi-meet:](https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-web1https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-web1)
+#### 1. Customizing [jitsi-meet:](https://github.com/jitsi/jitsi-meet)
 
 Dev-guide: https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-web1
 
@@ -22,13 +22,13 @@ jitsi-meet is the full (default) jitsi web/mobile client. The repo is huge and t
 
 Additionaly the documentaion is abysmal.. The only well written Tutorial is community-made but only covers developing with a self hosted Server. Find it [here](https://community.jitsi.org/t/how-to-how-to-build-jitsi-meet-from-source-a-developers-guide/75422 "here").
 
-#### 2. Using lib-jitsi-meet:
+#### 2. Using [lib-jitsi-meet:](https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-ljm-apiplus)
 
-lib-jitsi-meet is a "low-level" api to use jitsi in a s[elf made projects, similar to mediasoup.](https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-ljm-apiplushttps://jitsi.github.io/handbook/docs/dev-guide/dev-guide-ljm-apiplus)
+lib-jitsi-meet is a "low-level" api to use jitsi in a self made projects, similar to mediasoup.
 
 Documentation is ONE Page: https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-ljm-api plus ONE example [(here)](https://github.com/jitsi/lib-jitsi-meet/tree/master/doc/example) , which does not launch without some changes....
 
-Connection with audio and Video is a lot easier than with mediasoup. A "working" Instance can be found in this repo [(here)](https://github.com/xrchisense/xrevent-broadcaster-unity/tree/Jitsi-Lib). With souch a weak documentation could not figure out how to make a Device-Selector, how to control resolution or codecs or how to properly disconnect. 
+Connection with audio and Video is a lot easier than with mediasoup. A "working" Instance can be found in this repo [(here)](https://github.com/xrchisense/xrevent-broadcaster-unity/tree/Jitsi-Lib). With such a weak documentation could not figure out how to make a Device-Selector, how to control resolution or codecs or how to properly disconnect. 
 
 CONS: Weak documentation
 
