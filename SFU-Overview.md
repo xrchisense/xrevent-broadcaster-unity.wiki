@@ -16,15 +16,15 @@ Jitsi can be customized in two ways:
 
 #### 1. Customizing [jitsi-meet:](https://github.com/jitsi/jitsi-meet)
 
-Dev-guide: https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-web1
+Dev-guide: https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-web
 
 jitsi-meet is the full (default) jitsi web/mobile client. The repo is huge and to modify it you not only need a lot of dependencies but also linux.... 
 
 Additionaly the documentaion is abysmal.. The only well written Tutorial is community-made but only covers developing with a self hosted Server. Find it [here](https://community.jitsi.org/t/how-to-how-to-build-jitsi-meet-from-source-a-developers-guide/75422 "here").
 
-#### 2. Using [lib-jitsi-meet:](https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-ljm-apiplus)
+#### 2. Using [lib-jitsi-meet:](https://github.com/jitsi/lib-jitsi-meet)
 
-lib-jitsi-meet is a "low-level" api to use jitsi in a self made projects, similar to mediasoup.
+[lib-jitsi-meet](https://github.com/jitsi/lib-jitsi-meet) is a "low-level" api to use jitsi in a self made projects, similar to mediasoup.
 
 Documentation is ONE Page: https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-ljm-api plus ONE example [(here)](https://github.com/jitsi/lib-jitsi-meet/tree/master/doc/example) , which does not launch without some changes....
 
