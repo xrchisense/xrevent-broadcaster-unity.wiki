@@ -31,6 +31,7 @@ Documentation is ONE Page: https://jitsi.github.io/handbook/docs/dev-guide/dev-g
 Connection with audio and Video is a lot easier than with mediasoup. A "working" Instance can be found in this repo [(here)](https://github.com/xrchisense/xrevent-broadcaster-unity/tree/Jitsi-Lib). With such a weak documentation could not figure out how to make a Device-Selector, how to control resolution or codecs or how to properly disconnect. 
 
 CONS: Weak documentation
+
 TODO: Figure out if/how to make a Device-Selector, how to control resolution or codecs or how to properly disconnect.
 
 ## Galene:
