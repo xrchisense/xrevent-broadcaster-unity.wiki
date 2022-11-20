@@ -12,20 +12,54 @@
 
 ## Jitsi:
 
-TODO: Find the html/js consumer code that gets served and may be possible to adapt.
+Jitsi can be[ customized in two ways:](https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-web1https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-web1)
+
+#### [1. Customizing jitsi-meet:](https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-web1https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-web1)
+
+Dev-guide: https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-web1
+
+jitsi-meet is the full (default) jitsi web/mobile client. The repo is huge and to modify it you not only need a lot of dependencies but also linux.... 
+
+Additionaly the documentaion is abysmal.. The only well written Tutorial is community-made but only covers developing with a self hosted Server. Find it [here](https://community.jitsi.org/t/how-to-how-to-build-jitsi-meet-from-source-a-developers-guide/75422 "here").
+
+#### 2. Using lib-jitsi-meet:
+
+lib-jitsi-meet is a "low-level" api to use jitsi in a s[elf made projects, similar to mediasoup.](https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-ljm-apiplushttps://jitsi.github.io/handbook/docs/dev-guide/dev-guide-ljm-apiplus)
+
+Documentation is ONE Page: https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-ljm-api plus ONE example [(here)](https://github.com/jitsi/lib-jitsi-meet/tree/master/doc/example) , which does not launch without some changes....
+
+Connection with audio and Video is a lot easier than with mediasoup. A "working" Instance can be found in this repo [(here)](https://github.com/xrchisense/xrevent-broadcaster-unity/tree/Jitsi-Lib). With souch a weak documentation could not figure out how to make a Device-Selector, how to control resolution or codecs or how to properly disconnect. 
+
+CONS: Weak documentation
+
+## Galene:
+
+Very easy first "setup":
+
+https://galene.org/INSTALL.html
+
+In this test instance no possibility to change anything.
+
+Hurdle: written in GO.....
+
+TODO: find the html/js that gets served and may be possible to adapt.
 
 ## Janus:
+
+## ION.
+
+Plus: Seems like a good middle ground beteween MediaSoup and Galene, but written in GO.
+
+TODO: gather more information
 
 ## Mediasuop:
 
 [Here](https://artemis.mt.haw-hamburg.de/xrchitecture/xrevent/xrevent-broadcaster/-/tree/mediasoup) is the Repo with the WIP-Files
 
+Very Very Very low level API!. **NPM Import of the package only possible on Linux/Mac!**
+
+Plus: everything seems possible
+
+Hurdle: Very time-consuming to build most from scratch, had to install Linux.
+
 TODO: Finish the setup of simple Streamer/Server/Client.
-
-## ION.
-
-TODO: gather more information
-
-## Galene:
-
-TODO: Find the html/js consumer code that gets served and may be possible to adapt.
