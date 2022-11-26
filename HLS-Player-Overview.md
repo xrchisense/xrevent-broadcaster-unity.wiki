@@ -1,3 +1,15 @@
+## Media Loader
+
+| Name | Network Protocol|  |  | Look&Feel | License|  |  |
+|------|--|--|--|--|--|--|--|
+| [OpenPlayerJS](https://github.com/openplayerjs/openplayerjs)| HLS | | | +++ | MIT |  |  |
+| []()|  | | | |  |  |  |
+| []()|  | | | |  |  |  |
+| []()|  | | | |  |  |  |
+| []()|  | | | |  |  |  |
+
+
+
 ## P2P HLS Media Loader
 Infos about P2P Media Loader ([1](http://novage.com.ua/p2p-media-loader/technical-overview.html), [2](https://github.com/chocobozzz/p2p-media-loader), [3](https://docs.joinpeertube.org/contribute-architecture))
 
