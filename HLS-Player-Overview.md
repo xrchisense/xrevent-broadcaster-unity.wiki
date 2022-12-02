@@ -1,9 +1,9 @@
 ## Media Loader
 
-| Name | Network Protocol|  |  | Look&Feel | License|  |  |
+| Name | Network Protocol|  |  | Look&Feel | License | Demos |  |
 |------|--|--|--|--|--|--|--|
 | [OpenPlayerJS](https://github.com/openplayerjs/openplayerjs)| HLS | | | +++ | MIT |  |  |
-| [HLS.js](https://github.com/video-dev/hls.js/)| ISO BMFF (mp4 fragments) | | | | Apache 2.0 |  |  |
+| [HLS.js](https://github.com/video-dev/hls.js/)| ISO BMFF (mp4 fragments) | | | | Apache 2.0 | [Demo](https://hls-js.netlify.app/demo/) |  |
 | []()|  | | | |  |  |  |
 | []()|  | | | |  |  |  |
 | []()|  | | | |  |  |  |
