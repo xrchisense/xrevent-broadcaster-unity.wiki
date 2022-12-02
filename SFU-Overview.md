@@ -3,6 +3,7 @@
 |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |
 | [Jitsi Video Bridge](https://jitsi.org/jitsi-videobridge/) | Jitsi, CCC |  |  |  |  |  |  |
+| [jitsi-meet](https://github.com/jitsi/jitsi-meet) | Jitsi | jitsi-meet is the full (default) jitsi web/mobile client. |  | The repo is huge and to modify it you not only need a lot of dependencies but also linux. Additionaly the [documentation](https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-web) is abysmal. The only [well written tutorial](https://community.jitsi.org/t/how-to-how-to-build-jitsi-meet-from-source-a-developers-guide/75422) is community-made but only covers developing with a self hosted Server.|  |  |  |
 |  |  |  |  |  |  |  |  |
 | [Janus](https://janus.conf.meetecho.com/) | formally used by Mozilla |  |  |  |  |  |  |
 | [ION-SFU](https://github.com/pion/ion-sfu) | Seems like a good middle ground beteween MediaSoup and Galene. |  |  | written in GO  |  |  |  |
