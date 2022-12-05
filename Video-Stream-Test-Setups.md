@@ -41,6 +41,9 @@ As most of the WebRTC development is Linux cendtic, WSL is useful to get Ubuntu 
 
 #### Configure Janus
 1. Fire up Janus: `/opt/janus/bin/janus`
+2. Check http://172.31.156.43:8088/
+3. Check http://172.31.156.43:8188/
+
 
 
 
