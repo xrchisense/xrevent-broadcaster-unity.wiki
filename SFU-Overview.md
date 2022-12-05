@@ -27,5 +27,5 @@ TODO: find the html/js that gets served and may be possible to adapt.
 ## ION-SFU
 TODO: gather more information
 
-## Mediasuop:
+## Mediasoup:
 TODO: Finish the setup of simple Streamer/Server/Client.
