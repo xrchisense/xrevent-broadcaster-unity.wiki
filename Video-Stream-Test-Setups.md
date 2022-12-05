@@ -11,7 +11,17 @@
 
 
 ## Local WebRTC Setup with WSL Ubuntu and Janus
-...
+As most of the WebRTC development is Linux cendtic, WSL is useful to get Ubuntu onto a Win10 or above PC. For Janus development this toolchain might be useful.
+
+#### Prerequisites
+- Win10 or above
+
+#### Setting up Ubuntu on Win10
+1. Open Win-Terminal in Admin Mode and type `wsl --install` to install WSL and Ubuntu.
+2. Restart and open Ubuntu. Ubuntu will ask you for User and Password to enter when you open it for the first time.
+3. Upgrade Ubuntu using `sudo apt update && sudo apt upgrade`
+4. Check your home directory in Ubuntu with `explorer.exe .`
+5. Follow: https://learn.microsoft.com/de-de/windows/wsl/setup/environment 
 
 ## Local WebRTC Setup with Unity WebRTC and Unity RenderStreaming
 
