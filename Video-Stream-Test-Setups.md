@@ -33,10 +33,10 @@ As most of the WebRTC development is Linux cendtic, WSL is useful to get Ubuntu 
  `./configure --prefix=/usr --enable-openssl` \
  `make shared_library && sudo make install`
 4. Follow https://www.arabicprogrammer.com/article/69642491441/
-5. Install Meson `sudo apt-get install meson` \
+5. Install Meson `sudo apt-get install meson` 
 6. Dont forget the prefix when installing the libnice. `meson build --prefix=/usr`  \
  `ninja -C build` \
-`sudo ninja -C build install` \
+`sudo ninja -C build install` 
 
 
 
