@@ -39,7 +39,8 @@ As most of the WebRTC development is Linux cendtic, WSL is useful to get Ubuntu 
 `sudo ninja -C build install` 
 
 
-
+#### Configure Janus
+1. Fire up Janus: `/opt/janus/bin/janus`
 
 
 
