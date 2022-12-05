@@ -6,10 +6,10 @@
 | [jitsi-meet](https://github.com/jitsi/jitsi-meet) | Jitsi | jitsi-meet is the full (default) jitsi web/mobile client. |  | The repo is huge and to modify it you not only need a lot of dependencies but also linux. Additionaly the [documentation](https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-web) is abysmal. The only [well written tutorial](https://community.jitsi.org/t/how-to-how-to-build-jitsi-meet-from-source-a-developers-guide/75422) is community-made but only covers developing with a self hosted Server.|  | Yes |  |
 | [lib-jitsi-meet:](https://github.com/jitsi/lib-jitsi-meet) | Jitsi | [lib-jitsi-meet](https://github.com/jitsi/lib-jitsi-meet) is a "low-level" api to use jitsi in a self made projects, similar to mediasoup. |  | Documentation is [ONE page](https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-ljm-api) plus [ONE example](https://github.com/jitsi/lib-jitsi-meet/tree/master/doc/example) |  | With such a weak documentation could not figure out how to make a Device-Selector, how to control resolution or codecs or how to properly disconnect. |  |
 | [Janus](https://janus.conf.meetecho.com/) | formally used by Mozilla |  |  |  |  |  |  |
-| [ION-SFU](https://github.com/pion/ion-sfu) | Seems like a good middle ground beteween MediaSoup and Galene. |  |  | written in GO  |  |  |  |
+| [ION-SFU](https://github.com/pion/ion-sfu) | Seems like a good middle ground beteween MediaSoup and Galene. |  |  | written in GO  |  | Yes |  |
 | MediaSoup  | BigBlueButton, [Mozilla Hubs](https://hubs.mozilla.com/docs/system-overview.html)| Low-Level Video WebRTC API |  |  Very Low-Level API, **NPM Import of the package only possible on Linux/Mac!**, rather for projects starting from scratch  | everything seems possible  | [yes](https://github.com/xrchisense/xrevent-broadcaster-unity/wiki/SFU-Overview#mediasuop)|  |
 |  |  |  |  |  |  |  |  |
-| [Galène](https://galene.org/) | Universities | Very easy to [deploy](https://galene.org/INSTALL.html) Video Chat application  |  | disconnects during calls, in the test instance no possibilities to change anything, written in GO  |  |  |  |
+| [Galène](https://galene.org/) | Universities | Very easy to [deploy](https://galene.org/INSTALL.html) Video Chat application  |  | disconnects during calls, in the test instance no possibilities to change anything, written in GO  |  | Yes |  |
 
 ## Jitsi:
 Jitsi can be customized in two ways:
