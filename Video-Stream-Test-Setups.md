@@ -27,7 +27,7 @@ As most of the WebRTC development is Linux cendtic, WSL is useful to get Ubuntu 
 1. Install GCC `sudo apt install build-essential`
 2. Install OpenSSL `sudo apt-get install libssl-dev`
 3. Build libsrtp from source: \
- `wget https://github.com/cisco/libsrtp/archive/refs/tags/v2.4.2.tar.gz \
+ `wget https://github.com/cisco/libsrtp/archive/refs/tags/v2.4.2.tar.gz \\
 tar xfv v2.4.2.tar.gz \
 cd libsrtp-2.4.2 \
 ./configure --prefix=/usr --enable-openssl \
