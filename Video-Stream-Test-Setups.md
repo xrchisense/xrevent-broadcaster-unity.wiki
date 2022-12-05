@@ -2,7 +2,7 @@
 |----------------------------------------------|-------------------|--------|
 | [Local WebRTC Setup with Unreal Media Server](Video%20Stream%20Test%20Setups#local-webrtc-setup-with-unreal-media-server) | This local media server is easy to setup for a one-to-many broadcasting architecture and good for learning about various protocols as the server has a simple GUI and is free or charge. It is useful for learning about WebRTC signaling the practical way. | complete |
 | [Local WebRTC Setup with Unity WebRTC and Unity RenderStreaming](Video%20Stream%20Test%20Setups#Local-WebRTC-Setup-with-Unity-WebRTC-and-Unity-RenderStreaming)|  |  |
-| [Local/Remote WebRTC Setup with OBS Studio WebRTC](Video%20Stream%20Test%20Setups#localremote-webrtc-setup-with-obs-studio-webrtc) | The Service seems to be discontinued, but this example shows OBS might be an option for video ingest for the Artist. | halted |
+| [Local/Remote WebRTC Setup with OBS Studio WebRTC](Video%20Stream%20Test%20Setups#localremote-webrtc-setup-with-obs-studio-webrtc) | The Service seems to be discontinued, but this example shows OBS might be an option for video ingest for the artist. We could create a branded OBS version and distribute it for video source nodes. | halted |
 |  |  |  |
 | [Toms RTMP/HLS Server](Video%20Stream%20Test%20Setups#toms-rtmphls-server) |  |  |
 |  |  |  |
