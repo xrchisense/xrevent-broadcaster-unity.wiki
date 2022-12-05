@@ -26,8 +26,8 @@ As most of the WebRTC development is Linux cendtic, WSL is useful to get Ubuntu 
 #### Install Janus
 1. Install GCC `sudo apt install build-essential`
 2. Install OpenSSL `sudo apt-get install libssl-dev`
-3. Build libsrtp from source:<br\>
- `wget https://github.com/cisco/libsrtp/archive/refs/tags/v2.4.2.tar.gz <br\>
+3. Build libsrtp from source: \
+ `wget https://github.com/cisco/libsrtp/archive/refs/tags/v2.4.2.tar.gz /
 tar xfv v2.4.2.tar.gz<br\>
 cd libsrtp-2.4.2<br\>
 ./configure --prefix=/usr --enable-openssl<br\>
