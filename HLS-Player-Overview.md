@@ -4,7 +4,7 @@
 |------|--|--|--|--|--|--|--|
 | [OpenPlayerJS](https://github.com/openplayerjs/openplayerjs)| HLS | | | +++ | MIT |  |  |
 | [HLS.js](https://github.com/video-dev/hls.js/)| ISO BMFF (mp4 fragments) | | | | Apache 2.0 | [Demo](https://hls-js.netlify.app/demo/) |  |
-| []()|  | | | |  |  |  |
+| [Video.js](https://github.com/videojs/video.js)|  | | | | Apache 2.0  | [Demo](https://videojs.com/advanced) |  |
 | []()|  | | | |  |  |  |
 | []()|  | | | |  |  |  |
 
