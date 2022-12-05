@@ -23,6 +23,25 @@ As most of the WebRTC development is Linux cendtic, WSL is useful to get Ubuntu 
 4. Check your home directory in Ubuntu with `explorer.exe .`
 5. Follow: https://learn.microsoft.com/de-de/windows/wsl/setup/environment 
 
+#### Install Janus
+1. Install GCC `sudo apt install build-essential`
+2. Install OpenSSL `sudo apt-get install libssl-dev`
+3. Build libsrtp from source. `wget https://github.com/cisco/libsrtp/archive/refs/tags/v2.4.2.tar.gz
+tar xfv v2.4.2.tar.gz
+cd libsrtp-2.4.2
+./configure --prefix=/usr --enable-openssl
+make shared_library && sudo make install`
+4. Follow https://www.arabicprogrammer.com/article/69642491441/
+5. Install Meson sudo apt-get install meson
+6. Dont forget the prefix when installing the libnice. `meson build --prefix=/usr
+ninja -C build
+sudo ninja -C build install
+`
+
+
+
+
+
 ## Local WebRTC Setup with Unity WebRTC and Unity RenderStreaming
 
 #### Prerequisites
