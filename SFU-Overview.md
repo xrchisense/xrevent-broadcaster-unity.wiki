@@ -2,7 +2,7 @@
 |------|---------|-------------|---------|--------|--|--|--|
 |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |
-| [Jitsi Video Bridge](https://jitsi.org/jitsi-videobridge/) | Jitsi, CCC |  |  |  |  |  |  |
+| [Jitsi Video Bridge](https://jitsi.org/jitsi-videobridge/) | Jitsi, CCC |  |  |  |  | Yes |  |
 | [jitsi-meet](https://github.com/jitsi/jitsi-meet) | Jitsi | jitsi-meet is the full (default) jitsi web/mobile client. |  | The repo is huge and to modify it you not only need a lot of dependencies but also linux. Additionaly the [documentation](https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-web) is abysmal. The only [well written tutorial](https://community.jitsi.org/t/how-to-how-to-build-jitsi-meet-from-source-a-developers-guide/75422) is community-made but only covers developing with a self hosted Server.|  | Yes |  |
 | [lib-jitsi-meet:](https://github.com/jitsi/lib-jitsi-meet) | Jitsi | [lib-jitsi-meet](https://github.com/jitsi/lib-jitsi-meet) is a "low-level" api to use jitsi in a self made projects, similar to mediasoup. |  | Documentation is [ONE page](https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-ljm-api) plus [ONE example](https://github.com/jitsi/lib-jitsi-meet/tree/master/doc/example) |  | With such a weak documentation could not figure out how to make a Device-Selector, how to control resolution or codecs or how to properly disconnect. |  |
 | [Janus](https://janus.conf.meetecho.com/) | formally used by Mozilla |  |  |  |  |  |  |
