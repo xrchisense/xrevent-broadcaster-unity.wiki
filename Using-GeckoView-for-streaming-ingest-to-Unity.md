@@ -11,6 +11,7 @@ The diagram above roughly shows the technology stack available on Oculus 2 devic
 
 
 #### JVM Layer
+ExoPlayer2 API
 [ExoPlayer API](https://exoplayer.dev/rtsp.html) <br/>
 Android Media Player API <br/>
 
