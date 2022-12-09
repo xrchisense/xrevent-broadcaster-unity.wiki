@@ -5,7 +5,7 @@
 ...
 
 ## Background
-To display the live video stream XRevent Broadcaster uses the GeckoView browser API. Ian Philips created an early example of an Unity implementation publised at [1](https://github.com/IanPhilips/UnityOculusAndroidVRBrowser), we used. From a technical view the GeckoView browser uses internally googles [exoplayer2](https://github.com/google/ExoPlayer/tree/r2.15.0) API, which is the media player also used by AVpro a professional streaming solution for Unity.<br/> 
+To display the live video stream XRevent Broadcaster uses the GeckoView browser API. Ian Philips created an early example of an Unity implementation publised at [[1]](https://github.com/IanPhilips/UnityOculusAndroidVRBrowser), we used. From a technical view the GeckoView browser uses internally googles [exoplayer2](https://github.com/google/ExoPlayer/tree/r2.15.0) API, which is the media player also used by AVpro a professional streaming solution for Unity.<br/> 
 Currently it seems Mozilla jumped onto a another, from scratch, browser engine development called [Servo browser engine](https://github.com/servo/servo), which is a 64-bit only development. In future the XRevent Broadcaster may follow that route.
 
 ## Alternative Solutions
