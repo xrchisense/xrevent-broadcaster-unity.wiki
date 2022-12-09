@@ -14,6 +14,8 @@
 [Protocol Overview](Protocol-Overview)<br/>
 [HLS Player Overview](HLS-Player-Overview)<br/>
 
+[OpenSource Video Streaming Architectures](Open-Source-Video-Streaming)<br/>
+
 [SFU Overview](SFU-Overview)<br/>
 [MCU Overview](MCU-Overview)<br/>
 [CDN Services](CDN-Services)<br/>
@@ -22,7 +24,7 @@
 
 [Signaling using matrix](Signaling-using-matrix)<br/>
 [P2PCDN and P2PTV](P2PCDN-and-P2PTV)<br/>
-[Open Source Video Streaming](Open-Source-Video-Streaming)<br/>
+
 
 ### Entwurf
 [Mögliche Lösungsansätze](Mögliche-Lösungsansätze)<br/>
