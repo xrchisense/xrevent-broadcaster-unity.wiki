@@ -25,6 +25,7 @@
 
 ### Entwurf
 [Mögliche Lösungsansätze](Mögliche-Lösungsansätze)<br/>
+[XRevent Broadcaster Architecture](XRevent-Broadcaster-Architecture)<br/>
 [Using GeckoView for streaming ingest to Unity](Using-GeckoView-for-streaming-ingest-to-Unity)
 
 ### Implementierung
