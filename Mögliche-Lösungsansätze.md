@@ -4,15 +4,6 @@ FFMPEG can be used for direct stream to an e.g. SFU.
 ## eher WebRTC
 GStreamer can be used for creating WebRTC streams to an e.g. SFU.
 
-GStreamer Bind <br/>
-Unity WebRTC (https://docs.unity3d.com/Packages/com.unity.webrtc@2.4/manual/requirements.html) <br/>
-
-
-## eher Beides
-Unity WebView <br/>
-GeckoView browser engine ([1](https://github.com/IanPhilips/UnityOculusAndroidVRBrowser), 2, 3, ...) The Geckoview browser uses internally googles [exoplayer2](https://github.com/google/ExoPlayer/tree/r2.15.0) api.<br/>
-[Servo browser engine](https://github.com/servo/servo)
-
 # Network Infrastructure
 https://docs.openvidu.io/en/2.24.0/deployment/ce/on-premises/
 
