@@ -35,11 +35,3 @@ Firefox won't let you use your camera in an "insecure context" anymore. That mea
 3. Connect to localhost and Firefox will believe the server is running locally.
 
 
-
-# Using GeckoView for data ingest
-
-## Getting the image from GeckoView to Unity
-android.view.Surface > FBO > OES
-
-![Image of the Texture Pipeline](https://github.com/xrchisense/xrevent-broadcaster-unity/blob/main/Documentation/Images/GeckoRenderingOverview.png)
-
