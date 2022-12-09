@@ -1,7 +1,7 @@
 | Id | Link | Summary | Created by | Read by Tobias | Read by Thorbjörn | Quality Rating (Tob) | Quality Rating (Tho) | Removal Request |
 |----|------|---------|------------|----------------|-------------------|----------------------|----------------------|-----------------|
 | 1 | https://www.wowza.com/blog/low-latency-hls-vs-webrtc | LL-HLS vs. WebRTC | Tobias |  |  | +++ |  |  |
-| 1.1 | https://www.wowza.com/blog/streaming-protocols | Streaming Protocols Overview | Tobias |  |  | +++ |  |  |
+| 1.1 | https://www.wowza.com/blog/streaming-protocols | Streaming Protocols: Everything You Need to Know | Thorbjörn |  |  | +++ |  |  |
 | 2 | https://www.gl-systemhaus.de/blog/ll-hls-byte-range-addressing | LL-HLS Byte Range Adressierung | Tobias |  |  |  |  |  |
 | 3 | https://www.renderheads.com/content/docs/AVProVideo/articles/feature-streaming.html | AVPro Streaming Capabilities | Tobias |  |  |  |  |  |
 | 4 |  |  |  |  |  |  |  |  |
