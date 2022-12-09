@@ -37,3 +37,47 @@ Note: The URL must be [Percent Encoded](https://developer.mozilla.org/en-US/docs
 When encoding MP4 videos for streaming make sure they are encoded with the video header data at the beginning of the file. You normally do this by selecting “Fast Start” in QuickTime encoder, or use the “-movflags faststart” option in FFMPEG, Other encoders will have a similar option. To prepare an MP4 for streaming using FFMPEG you can use the following command: `ffmpeg -i %1 -acodec copy -vcodec copy -movflags faststart %1-streaming.mp4`
 
 HowTo https://trac.ffmpeg.org/wiki/ffserver
+
+## Streaming to Janus
+
+### Method 1: Streaming a local file (used on Linux Server)
+
+`ffmpeg -re -stream_loop -1 -flags low_delay -i timelineLow.mkv -c:v copy -an -f rtp rtp://173.212.192.241:5004 -c:a copy -vn -f rtp rtp://173.212.192.241:5002`
+
+`-re`: _Realtime:_ Streams the file at the fps rate the file is encoded at.
+
+`-stream_loop -1` Loops the File X amount of times. _-1_ loops continuously.
+
+`-flags low_delay` I don't know if this does anything. (Signals the encoder to use a low_delay Mode)
+
+`-i` The Input file.
+
+`-c:v copy` _Video Codec:_ `copy` means the Video is not encoded again.
+
+`-an` _Audio none_
+
+`-f rtp rtp://173.212.192.241:5004` The location where the video stream is pointed.
+
+`-c:a copy -vn -f rtp rtp://173.212.192.241:5002` Same as above but for audio.
+
+### Method 2: Streaming from OBS (used on Windows). 
+
+`.\ffmpeg.exe -listen 1 -timeout 1000 -flags low_delay -i tcp://localhost:1980/live/webrtc -b:v 800k -c:v libvpx -an -f rtp rtp://173.212.192.241:5004 -b:a 48k -c:a libopus -vn -f rtp rtp://173.212.192.241:5002`
+
+`-listen 1 -timeout 1000` Tells ffmpeg to listen for Input for 1000 seconds.
+
+`-flags low_delay` I don't know if this does anything. (Signals the encoder to use a low_delay Mode)
+
+`-i tcp://localhost:1980/live/webrtc` The URL where ffmpeg is listening. 
+
+Here is the OBS Config:
+
+![OBS CONFIG](https://i.imgur.com/EKp05Vd.png)
+
+`-b:v 800k -c:v libvpx` ffmpeg re-encodes the video to vpX with a bitrate of 800k.
+
+`-an -f rtp rtp://173.212.192.241:5004` "Audio None" and the Endpoint for the Videostream.
+
+`-b:a 48k -c:a libopus` ffmpeg re-encodes the audio to Opus with a bitrate of 48k.
+
+`-vn -f rtp rtp://173.212.192.241:5002` "Video none" and the Endpoint for the Adiostream.
