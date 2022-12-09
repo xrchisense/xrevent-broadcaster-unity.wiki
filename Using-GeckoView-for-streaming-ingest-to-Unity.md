@@ -10,11 +10,11 @@
 The diagram above roughly shows the technology stack available on Oculus 2 devices. 
 
 
-### JVM Layer
+#### JVM Layer
 [ExoPlayer API](https://exoplayer.dev/rtsp.html) <br/>
 Android Media Player API <br/>
 
-### Linux Layer
+#### C/C++ Layer
 [FFmpeg Bind](http://giganeo.com/2017/10/29/ffmpeg-unity-bind/)
 
 
