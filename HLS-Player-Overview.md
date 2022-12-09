@@ -15,6 +15,7 @@ Infos about P2P Media Loader ([1](http://novage.com.ua/p2p-media-loader/technica
 
 | Name | Network Protocol|  |  | Look&Feel | License|  |  |
 |------|--|--|--|--|--|--|--|
+| [Paella Player](https://paellaplayer.upv.es/)| HLS | | | |  |  |  |
 | [Clappr]()| HLS | | | +++ |  |  |  |
 | [HLS.js]()| HLS  | | | |  |  |  |
 | [Flowplayer]()| HLS | | | +++ |  |  |  |
