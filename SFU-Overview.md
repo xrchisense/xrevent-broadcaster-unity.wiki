@@ -19,6 +19,9 @@ Jitsi can be customized in two ways:
 #### 2. Using [lib-jitsi-meet:](https://github.com/jitsi/lib-jitsi-meet)
 TODO: Figure out if/how to make a Device-Selector, how to control resolution or codecs or how to properly disconnect.
 
+#### Further Information
+Jitsi Meet (https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-mobile-jitsi-meet, https://github.com/avstack/jitsi-meet-unity-demo, https://github.com/avstack/gst-meet, https://github.com/mrayy/mrayGStreamerUnity, https://community.jitsi.org/t/gst-meet-connecting-native-code-including-unity-to-jitsi-meet-status-update/117094, https://github.com/linh-nh/gstreamer-jitsi-meet,  https://www.youtube.com/watch?v=AlmOvYJzIoI)
+
 ## Galene:
 TODO: find the html/js that gets served and may be possible to adapt.
 
