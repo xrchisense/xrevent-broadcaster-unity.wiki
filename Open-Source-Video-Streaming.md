@@ -11,7 +11,8 @@
 
 ## BigBlueButton
 [BBB Documentation](https://docs.bigbluebutton.org/2.5/install.html) \
-[BBB Architecture](https://docs.bigbluebutton.org/2.4/architecture.html)
+[BBB Architecture](https://docs.bigbluebutton.org/2.4/architecture.html) \
+[Scaling Architecture with Scalite](https://github.com/blindsidenetworks/scalelite#architecture-of-scalelite) 
 
 ![BBB Diagram about the Architecture.](https://github.com/xrchisense/xrevent-broadcaster-unity/blob/main/Documentation/Images/BBBArchitecture.png)
 
