@@ -20,8 +20,9 @@
 
 ## OpenVidu
 [Documentation](https://docs.openvidu.io) \
+[OpenVidu Architecture](https://docs.openvidu.io/en/2.24.0/developing-your-video-app/) \
 [Git Repo](https://github.com/OpenVidu)
-
+![OpenVidu Diagram of the Architecture.](https://github.com/xrchisense/xrevent-broadcaster-unity/blob/main/Documentation/Images/OpenVidu_Architecture.png)
 
 
 ## OpenCast
