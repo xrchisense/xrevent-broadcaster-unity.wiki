@@ -42,7 +42,7 @@ HowTo https://trac.ffmpeg.org/wiki/ffserver
 
 ### Method 1: Streaming a local file (used on Linux Server)
 
-`ffmpeg -re -stream_loop -1 -flags low_delay -i timelineLow.mkv -c:v copy -an -f rtp rtp://173.212.192.241:5004 -c:a copy -vn -f rtp rtp://173.212.192.241:5002`
+`ffmpeg -re -stream_loop -1 -flags low_delay -i timelineLow.mkv -c:v copy -an -f rtp rtp://XXX.XXX.XXX.XXX:5004 -c:a copy -vn -f rtp rtp://XXX.XXX.XXX.XXX:5002`
 
 `-re`: _Realtime:_ Streams the file at the fps rate the file is encoded at.
 
@@ -56,13 +56,13 @@ HowTo https://trac.ffmpeg.org/wiki/ffserver
 
 `-an` _Audio none_
 
-`-f rtp rtp://173.212.192.241:5004` The location where the video stream is pointed.
+`-f rtp rtp://XXX.XXX.XXX.XXX:5004` The location where the video stream is pointed.
 
-`-c:a copy -vn -f rtp rtp://173.212.192.241:5002` Same as above but for audio.
+`-c:a copy -vn -f rtp rtp://XXX.XXX.XXX.XXX:5002` Same as above but for audio.
 
 ### Method 2: Streaming from OBS (used on Windows). 
 
-`.\ffmpeg.exe -listen 1 -timeout 1000 -flags low_delay -i tcp://localhost:1980/live/webrtc -b:v 800k -c:v libvpx -an -f rtp rtp://173.212.192.241:5004 -b:a 48k -c:a libopus -vn -f rtp rtp://173.212.192.241:5002`
+`.\ffmpeg.exe -listen 1 -timeout 1000 -flags low_delay -i tcp://localhost:1980/live/webrtc -b:v 800k -c:v libvpx -an -f rtp rtp://XXX.XXX.XXX.XXX:5004 -b:a 48k -c:a libopus -vn -f rtp rtp://XXX.XXX.XXX.XXX:5002`
 
 `-listen 1 -timeout 1000` Tells ffmpeg to listen for Input for 1000 seconds.
 
@@ -76,8 +76,8 @@ Here is the OBS Config:
 
 `-b:v 800k -c:v libvpx` ffmpeg re-encodes the video to vpX with a bitrate of 800k.
 
-`-an -f rtp rtp://173.212.192.241:5004` "Audio None" and the Endpoint for the Videostream.
+`-an -f rtp rtp://XXX.XXX.XXX.XXX:5004` "Audio None" and the Endpoint for the Videostream.
 
 `-b:a 48k -c:a libopus` ffmpeg re-encodes the audio to Opus with a bitrate of 48k.
 
-`-vn -f rtp rtp://173.212.192.241:5002` "Video none" and the Endpoint for the Adiostream.
+`-vn -f rtp rtp://XXX.XXX.XXX.XXX:5002` "Video none" and the Endpoint for the Adiostream.
