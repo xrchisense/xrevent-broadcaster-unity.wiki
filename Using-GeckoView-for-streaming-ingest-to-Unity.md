@@ -29,6 +29,8 @@ Android Media Player API <br/>
 #### C/C++ Layer
 [FFmpeg Bind](http://giganeo.com/2017/10/29/ffmpeg-unity-bind/)
 
+## GeckoView Architecture
+[GeckoView Architecture](https://firefox-source-docs.mozilla.org/mobile/android/geckoview/contributor/geckoview-architecture.html)
 
 ## Getting the image from GeckoView to Unity
 android.view.Surface > FBO > OES
