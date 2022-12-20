@@ -1,4 +1,19 @@
-# Android All-in-One
+# Supported Android SDK versions by Unity 
+| API Level | 2020.3 | 2021.3 |  |  |  | |  |
+|------|--------------|-----------|-------|--------|---------------|--|--|
+| Android 4.4, "KitKat", API level 19 | x | No |  |  |  |  |  |
+| Android 5.0, "Lollipop", API level 21 | x | No |  |  |  |  |  |
+| Android 5.1, "Lollipop", API level 22 | x | x |  |  |  |  |  |
+| Android 6.0, "Marshmallow", API level 23 | x | x|  |  |  |  |  |
+| Android 7.0, "Nougat", API level 24 | x | x |  |  |  |  |  |
+| Android 7.1, "Nougat", API level 25 | x | x |  |  |  |  |  |
+| Android 8.0, "Oreo", API level 26 | x | x |  |  |  |  |  |
+| Android 9.0, "Pie", API level 28 | x | x |  |  |  |  |  |
+| Android 10.0, API level 29 | x | x |  |  |  |  |  |
+| Android 11.0, API level 30 | x | x |  |  |  |  |  |
+| | | |  |  |  |  |  |
+
+# Android All-in-One Hardware
 
 | Name | Manufacturer | API Level | Store | Resolution | Battery time | | Supported |
 |------|--------------|-----------|-------|--------|---------------|--|--|
