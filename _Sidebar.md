@@ -9,7 +9,7 @@
 
 ### Analyse
 [Reading List](Reading-List)<br/>
-[VR Hardware List](VR-Hardware-List)
+[VR Android API List](VR-Hardware-List)
 
 [Existing Unity Packages](Existing-Unity-Packages)<br/>
 [Protocol Overview](Protocol-Overview)<br/>
