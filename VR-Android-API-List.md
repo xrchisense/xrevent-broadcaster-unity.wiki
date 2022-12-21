@@ -1,5 +1,5 @@
 # Supported Android SDK versions by Unity 
-| API Level | 2020.3 | 2021.3 |  |  |  | |  |
+| API Level | [2020.3](https://docs.unity3d.com/2020.3/Documentation/ScriptReference/AndroidSdkVersions.html) | [2021.3](https://docs.unity3d.com/ScriptReference/AndroidSdkVersions.html) |  |  |  | |  |
 |------|--------------|-----------|-------|--------|---------------|--|--|
 | Android 4.4, "KitKat", API level 19 | x | No |  |  |  |  |  |
 | Android 5.0, "Lollipop", API level 21 | x | No |  |  |  |  |  |
