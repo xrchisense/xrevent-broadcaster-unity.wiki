@@ -3,5 +3,5 @@
 [GeckoView Source](https://searchfox.org/mozilla-central/source/mobile/android/geckoview)
 
 ## Notes
-Unity does not support building the latest API Levels for android. [Have a look for the supported APIs.](https://github.com/xrchisense/xrevent-broadcaster-unity/wiki/VR-Android-API-List#supported-android-sdk-versions-by-unity). As for Unity 2020.3.XX the most recent version of GeckoView would be 90.XX.
-This geckoview-XXXXX-XXXX.aar would be the latest one could use without additional toolchain tweaks.
+Unity does not support building the latest API Levels for Android. [Have a look for the supported APIs.](https://github.com/xrchisense/xrevent-broadcaster-unity/wiki/VR-Android-API-List#supported-android-sdk-versions-by-unity). As for Unity 2020.3.XX the Android Build Support would not be able to compile the most recent version of GeckoView. It only supports API Levels up to 30. That given, only GeckoView versions <= 90.XX can be compiled.
+The geckoview-XXXXX-90.XX.aar would be the latest one could use without additional toolchain tweaks.
