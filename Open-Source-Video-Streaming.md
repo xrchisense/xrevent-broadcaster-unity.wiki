@@ -3,9 +3,9 @@
 [BigBlueButton](https://github.com/xrchisense/xrevent-broadcaster-unity/wiki/Open-Source-Video-Streaming#bigbluebutton)
 [OpenVidu](https://docs.openvidu.io)
 
-## ION-SFU
-[ION (Federated) Architecture](https://blog.livekit.io/scaling-webrtc-with-distributed-mesh/)
-
+## LiveKit (ION-SFU)
+[LiveKit(Federated) Architecture](https://blog.livekit.io/scaling-webrtc-with-distributed-mesh/)
+![Diagram of LiveKit Federated Architecture ](https://github.com/xrchisense/xrevent-broadcaster-unity/blob/main/Documentation/Images/ION-Architecture.png)
 
 
 ## Jitsi
