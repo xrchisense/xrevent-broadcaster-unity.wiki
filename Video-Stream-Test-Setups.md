@@ -10,6 +10,17 @@
 |  |  |  |
 
 
+## LiveKit (PION)
+
+#### Install React Client Development Toolchain
+1. Git clone https://github.com/livekit/livekit-react#development-setup
+2. Open project in VS Code
+3. Install yarn, for Windows e.g. using `npm install -global yarn`
+4. Switch to the project folder and `yarn install`
+
+
+
+
 ## Local WebRTC Setup with WSL Ubuntu and Janus
 As most of the WebRTC development is Linux cendtic, WSL is useful to get Ubuntu onto a Win10 or above PC. For Janus development this toolchain might be useful.
 
