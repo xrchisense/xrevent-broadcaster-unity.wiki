@@ -6,7 +6,7 @@
 
 ## LiveKit (ION-SFU)
 [LiveKit Documentation](https://docs.livekit.io/getting-started/server-setup/) \
-[LiveKit(Federated) Architecture](https://blog.livekit.io/scaling-webrtc-with-distributed-mesh/) \
+[LiveKit(Federated) Architecture](https://blog.livekit.io/scaling-webrtc-with-distributed-mesh/) 
 
 
 ![Diagram of LiveKit Federated Architecture ](https://github.com/xrchisense/xrevent-broadcaster-unity/blob/main/Documentation/Images/ION-Architecture.png)
