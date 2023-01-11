@@ -1,6 +1,6 @@
 # Page Menu
 ### Live Streaming Setups
-[Public Viewing cinemaDemo](Public-Viewing-cinemaDemo)
+[Public Viewing cinemaDemo](Public-Viewing-cinemaDemo) \
 [VJ LiveSet Demo](VJ-LiveSet-Demo)
 
 [Live Streaming Tools](Live-Streaming-Tools)
