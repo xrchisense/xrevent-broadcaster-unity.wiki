@@ -9,6 +9,7 @@ livekit-cli.exe list-ingress --api-secret 9fUchfZ0R48ofds3FPcZskTebWAH1lfu1fjxkS
 ```
 
 Create new ingest
+
 To create a new ingress, you need to create a configuration .json file, which needs to be referenced in the cli command below. E.g.
 
 `{
