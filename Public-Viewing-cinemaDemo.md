@@ -13,9 +13,9 @@ livekit-cli.exe list-ingress --api-secret 9fUchfZ0R48ofds3FPcZskTebWAH1lfu1fjxkS
 To create a new ingress, you need to create a configuration .json file, which needs to be referenced in the cli command below. E.g.
 
 `{
-    "name": "XRevent Broadcaster", \
-    "room_name": "GasStation", \
-    "participant_identity": "user-05a0c160", \
+    "name": "XRevent Broadcaster", \\
+    "room_name": "GasStation", /
+    "participant_identity": "user-05a0c160", //
     "participant_name": "user-05a0c160" \
 }`
 
