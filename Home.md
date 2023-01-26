@@ -12,4 +12,6 @@ In our use case a creator is streaming live video to a VR world. In order to rea
 
 With the xrevent-broadcaster plugin, the video stream can use WebRTC boosting up the round trip speed of a stimulus-response cycle to sub-second transmission time. A greater greater perceived presence is the result.
 
-## 2 Synchronicity: ...
+## 2 Synchronicity: 
+t.b.a.
+...
