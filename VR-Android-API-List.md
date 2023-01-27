@@ -19,6 +19,6 @@
 
 | Name | Manufacturer | API Level | Store | Resolution | Battery time | | Supported |
 |------|--------------|-----------|-------|--------|---------------|--|--|
-| Oculus | Meta | 25 |  |  |  |  |  |
-| Oculus 2 | Meta | 29 |  |  |  |  |  |
-| Pico 4 | [ByteDance](https://en.wikipedia.org/wiki/ByteDance) | 27?? | 2160 x 2160 per eye @ 90 Hz |  |  |  |  |
+| Oculus | Meta | 25 | [Oculus Store](https://www.oculus.com/experiences/quest/?locale=de_DE) | 1440 x 1600 per eye @ 72 Hz | 2-3h |  |  |
+| Oculus 2 | Meta | 29 | [Oculus Store](https://www.oculus.com/experiences/quest/?locale=de_DE)  | 1832 x 1920 per eye @ 90 Hz /120 Hz (experimental) |  | 2-3h |  |
+| Pico 4 | [ByteDance](https://en.wikipedia.org/wiki/ByteDance) | 27?? | [Pico Store](https://www.picoxr.com/de/software/pico-store) | 2160 x 2160 per eye @ 90 Hz |  |  |  |
