@@ -13,5 +13,7 @@ In our use case a creator is streaming live video to a VR world. In order to rea
 With the xrevent-broadcaster plugin, the video stream can use WebRTC boosting up the round trip speed of a stimulus-response cycle to sub-second transmission time. A greater greater perceived presence is the result.
 
 ## 2 Synchronicity: 
-t.b.a.
+The second issue when socializing in VR in a multi-user scenario regards the information which is perceived. Typically video and audio is often played in a "onStart" or "onEnter" basis in Unity. Ambient music for examle just starts e.g. when entering the elevator. This results in offset information presented to each user. In our opinion this is a wasted opportinity to facilitate conversations about e.g. personal preferences an opportunity for a shared encounter is lost by design. 
+
+With the xrevent-broadcaster all visitors perceive the same information in a timely manner, eventhough their internet bandwith may vary greatly. Depending on the used steaming service (e.g. we recommend livekit), the xrevent-broadcaster is able to reduce video quality in order to keep realtime streaming up without falling back to buffering states.
 ...
