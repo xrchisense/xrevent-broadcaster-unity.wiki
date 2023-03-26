@@ -1,5 +1,5 @@
 # Problem Statement
-This project focusses on low-latency video streaming into VR worlds created with Unity and experienced using Oculus, Oculus2 or Pico. Low-latency video streaming can solve to interaction problems in VR: 
+This project focusses on low-latency video streaming into VR worlds created with Unity and experienced using Oculus, Oculus2 or Pico 4. Low-latency video streaming can solve to interaction problems in VR: 
 
 1. Presence among remote performer and visitor. <br/>
 2. Communication between visitors about video content (synchronicity).
