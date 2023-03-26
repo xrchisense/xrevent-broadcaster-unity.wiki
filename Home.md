@@ -25,4 +25,4 @@ We have created two demos to illustrate either of the two stated problems above.
 
 [[File:https://github.com/xrchisense/xrevent-broadcaster-unity/blob/main/Documentation/Images/LSDSplash.jpg|150px |link=http://www.example.org |alt=Alt text|Title text]]
 
-
+[<img src="http://www.google.com.au/images/nav_logo7.png">](http://google.com.au/)
