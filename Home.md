@@ -21,5 +21,5 @@ With the xrevent-broadcaster all visitors perceive the same information in a tim
 We have created two demos to illustrate either of the two stated problems above. Have a look at the LiveSet Demo and the CinemaDemo to explore the live streaming experience in a readymade multiplayer scenario.
 
 
-[<img src="https://github.com/xrchisense/xrevent-broadcaster-unity/blob/main/Documentation/Images/LSDSplash.jpg?raw=true">](http://google.com.au/)
-[<img src="https://github.com/xrchisense/xrevent-broadcaster-unity/blob/main/Documentation/Images/CDSplash.jpg?raw=true">](http://google.com.au/)
+[<img src="https://github.com/xrchisense/xrevent-broadcaster-unity/blob/main/Documentation/Images/LSDSplash.jpg?raw=true">](https://github.com/xrchisense/xrevent-broadcaster-liveSetDemo)
+[<img src="https://github.com/xrchisense/xrevent-broadcaster-unity/blob/main/Documentation/Images/CDSplash.jpg?raw=true">](https://github.com/xrchisense/xrevent-broadcaster-cinemaDemo)
