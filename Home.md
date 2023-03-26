@@ -23,6 +23,6 @@ We have created two demos to illustrate either of the two stated problems above.
 ![LiveSet Demo Logo | link=http://fischerkinder.de](https://github.com/xrchisense/xrevent-broadcaster-unity/blob/main/Documentation/Images/LSDSplash.jpg?raw=true)
 ![Cinema Demo Logo](https://github.com/xrchisense/xrevent-broadcaster-unity/blob/main/Documentation/Images/CDSplash.jpg?raw=true)
 
-[[File:https://github.com/xrchisense/xrevent-broadcaster-unity/blob/main/Documentation/Images/LSDSplash.jpg|150px |link=http://www.example.org |alt=Alt text|Title text]]
+[[File=https://github.com/xrchisense/xrevent-broadcaster-unity/blob/main/Documentation/Images/LSDSplash.jpg|150px |link=http://www.example.org |alt=Alt text|Title text]]
 
 
