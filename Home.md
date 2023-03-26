@@ -20,6 +20,12 @@ With the xrevent-broadcaster all visitors perceive the same information in a tim
 # Quickstart Demo
 We have created two demos to illustrate either of the two stated problems above. Have a look at the LiveSet Demo and the CinemaDemo to explore the live streaming experience in a readymade multiplayer scenario.
 
-
 [<img src="https://github.com/xrchisense/xrevent-broadcaster-unity/blob/main/Documentation/Images/LSDSplash.jpg?raw=true">](https://github.com/xrchisense/xrevent-broadcaster-liveSetDemo)
 [<img src="https://github.com/xrchisense/xrevent-broadcaster-unity/blob/main/Documentation/Images/CDSplash.jpg?raw=true">](https://github.com/xrchisense/xrevent-broadcaster-cinemaDemo)
+
+# Main repositories
+1. To get the xrevent-broadcaster plugin to work you need to use a WebRTC provider. We used livekit to create a browser based video ingest and signal testing react app. The repository for the app can be found here: [https://github.com/xrchisense/xrevent-broadcaster-react](https://github.com/xrchisense/xrevent-broadcaster-react)
+
+2. The plugin to use in your Unity app, can be found here: https://github.com/xrchisense/xrevent-broadcaster-unity
+
+3. And the low-level code, the actual Android Plugin, can be found here: https://github.com/xrchisense/xrevent-broadcaster-android
