@@ -6,7 +6,7 @@ This project focusses on low-latency video streaming into VR worlds created with
 
 ## 1 Cross-Reality Presence
 Cross-Realiy applications are focussed on facilitating interaction among users who's presence may origin from different environments. Users presence may origin from bodily activities in VR or videostreams containing their presence representations.
-In our use case a creator is streaming live video to a VR world. In order to react on his audience (e.g. in a live set), a timely feedback is essential. Think of a commedian pacing reactions an new actions. A delay of 3-5 seconds breakes up the communication cycle. It may even dissolve the perceived presence among creator and audience. The below diagram shows latencies typical for HLS (HTTP Live-Streaming) we may be familiar with when watching a youtube livetream connecting video presence of the streamer with the live chat presence of the audience.
+In our use case a creator is streaming live video to a VR world. In order to react on his audience (e.g. in a live set), a timely feedback is essential. Think of a commedian pacing reactions and new actions. A delay of 3-5 seconds breakes up the communication cycle. It may even dissolve the perceived presence among creator and audience. The below diagram shows latencies typical for HLS (HTTP Live-Streaming) we may be familiar with when watching a youtube livetream connecting video presence of the streamer with the live chat presence of the audience.
 
 ![HLS versus WebRTC Diagram.](https://github.com/xrchisense/xrevent-broadcaster-unity/blob/main/Documentation/Images/DiagramWebRTC.png)
 
